@@ -1,4 +1,4 @@
-# 📌 Modelo de Negócio - E-commerce de Fast Fashion
+# Modelo de Negócio - E-commerce de Fast Fashion
 
 ## 🔹 Introdução
 Este projeto documenta os processos de negócio de um modelo de e-commerce de fast fashion baseado na Shein. A modelagem foi realizada para representar o fluxo de trabalho de cada processo essencial.
@@ -16,13 +16,10 @@ Cada um desses processos pode ser documentado em páginas individuais nesta Wiki
 
 ---
 
-## 📌 Processos de Negócio
+## Processos de Negócio
 
 ### 🔹 Cadastro e Login
 Este processo cobre o registro de novos usuários e o login no sistema.
-
-**Diagrama:**  
-<!-- Insira aqui a imagem do diagrama de Cadastro e Login -->
 
 #### **Tabela de Detalhamento**
 
@@ -34,13 +31,13 @@ Este processo cobre o registro de novos usuários e o login no sistema.
 | Login do Cliente            | E-mail e Senha                    | Acesso ao sistema                   | O cliente insere suas credenciais para acessar a conta.                                             |
 | Recuperação de Senha (opcional) | E-mail ou Telefone            | Nova senha gerada                   | Caso o cliente tenha esquecido a senha, um código de redefinição é enviado para e-mail ou telefone. |
 
+**Diagrama:**  
+![diagrama_cadastro_login](https://github.com/user-attachments/assets/21d2b5cf-a53a-49b8-8c41-d054c6d6403c)
+
 ---
 
 ### 🔹 Aquisição e Gestão de Produtos
 Processo responsável pela seleção de fornecedores, compra de produtos e controle de qualidade.
-
-**Diagrama:**  
-<!-- Insira aqui a imagem do diagrama de Aquisição e Gestão de Produtos -->
 
 #### **Tabela de Detalhamento**
 
@@ -53,13 +50,13 @@ Processo responsável pela seleção de fornecedores, compra de produtos e contr
 | Controle de Qualidade        | Produtos recebidos                              | Produtos aprovados ou rejeitados           | Após o recebimento, é feita uma inspeção para verificar se estão dentro dos padrões exigidos.              |
 | Armazenamento no Estoque     | Produtos aprovados                              | Produtos cadastrados e disponíveis para venda | Os produtos aprovados são registrados no sistema e armazenados para venda.                               |
 
+**Diagrama:** 
+![diagrama_aquisicao_logistica](https://github.com/user-attachments/assets/bb6770ca-7658-4610-b1e3-d0d9fbdf63ec)
+
 ---
 
 ### 🔹 Processo de Compra
 Fluxo que envolve a navegação no site, adição de produtos ao carrinho e checkout.
-
-**Diagrama:**  
-<!-- Insira aqui a imagem do diagrama de Processo de Compra -->
 
 #### **Tabela de Detalhamento**
 
@@ -71,13 +68,13 @@ Fluxo que envolve a navegação no site, adição de produtos ao carrinho e chec
 | Pagamento             | Dados de cartão/pix/boleto       | Pagamento aprovado ou rejeitado    | O sistema processa a transação financeira e valida o pagamento.                                      |
 | Confirmação do Pedido | Pedido processado                | Número do pedido e status atualizado | O cliente recebe a confirmação da compra e os detalhes do pedido (código de rastreio, etc.).        |
 
+**Diagrama:**  
+![diagrama_compra](https://github.com/user-attachments/assets/430eb66b-6778-4a2e-a2c7-ed8a6541a6ac)
+
 ---
 
 ### 🔹 Logística e Entrega
 Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
-
-**Diagrama:**  
-<!-- Insira aqui a imagem do diagrama de Logística e Entrega -->
 
 #### **Tabela de Detalhamento**
 
@@ -90,13 +87,13 @@ Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
 | Entrega ao Cliente         | Produto em trânsito        | Produto entregue                     | O pedido é entregue no endereço informado.                                                       |
 | Confirmação de Entrega     | Cliente recebe o produto   | Entrega confirmada                   | O sistema registra que o pedido foi recebido com sucesso.                                        |
 
+**Diagrama:**  
+![diagrama_compra](https://github.com/user-attachments/assets/ee3af1f4-e22e-45df-bdbc-351978cc9f76)
+
 ---
 
 ### 🔹 Pós-Venda
 Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para melhoria contínua.
-
-**Diagrama:**  
-<!-- Insira aqui a imagem do diagrama de Pós-Venda -->
 
 #### **Tabela de Detalhamento**
 
@@ -107,9 +104,10 @@ Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para mel
 | Processamento de Troca/Reembolso     | Pedido aprovado           | Produto substituído ou reembolso efetuado   | É feita a troca (postagem de um novo produto) ou o processamento do reembolso.                     |
 | Feedback do Cliente                  | Experiência do cliente    | Avaliação e melhorias contínuas             | O cliente avalia a experiência, e a loja mapeia pontos de melhoria para aperfeiçoar seus serviços.  |
 
+**Diagrama:**  
+![diagrama_pos_venda](https://github.com/user-attachments/assets/02b148f6-6acc-48fd-ad5e-83cf217b3f53)
+
 ---
 
-## 📌 Conclusão
+## Conclusão
 Com esses processos documentados, é possível ter uma visão clara do **fluxo de trabalho** do e-commerce de fast fashion, identificando cada etapa, seus responsáveis e os pontos críticos de decisão.
-
-<!-- Fim do documento -->
