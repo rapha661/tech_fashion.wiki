@@ -31,7 +31,8 @@ Este processo cobre o registro de novos usuários e o login no sistema.
 | Login do Cliente            | E-mail e Senha                    | Acesso ao sistema                   | O cliente insere suas credenciais para acessar a conta.                                             |
 | Recuperação de Senha (opcional) | E-mail ou Telefone            | Nova senha gerada                   | Caso o cliente tenha esquecido a senha, um código de redefinição é enviado para e-mail ou telefone. |
 
-**Diagrama:**  
+**Diagrama:** 
+ 
 ![diagrama_cadastro_login](https://github.com/user-attachments/assets/21d2b5cf-a53a-49b8-8c41-d054c6d6403c)
 
 ---
@@ -51,6 +52,7 @@ Processo responsável pela seleção de fornecedores, compra de produtos e contr
 | Armazenamento no Estoque     | Produtos aprovados                              | Produtos cadastrados e disponíveis para venda | Os produtos aprovados são registrados no sistema e armazenados para venda.                               |
 
 **Diagrama:** 
+
 ![diagrama_aquisicao_logistica](https://github.com/user-attachments/assets/bb6770ca-7658-4610-b1e3-d0d9fbdf63ec)
 
 ---
@@ -69,6 +71,7 @@ Fluxo que envolve a navegação no site, adição de produtos ao carrinho e chec
 | Confirmação do Pedido | Pedido processado                | Número do pedido e status atualizado | O cliente recebe a confirmação da compra e os detalhes do pedido (código de rastreio, etc.).        |
 
 **Diagrama:**  
+
 ![diagrama_compra](https://github.com/user-attachments/assets/430eb66b-6778-4a2e-a2c7-ed8a6541a6ac)
 
 ---
@@ -88,6 +91,7 @@ Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
 | Confirmação de Entrega     | Cliente recebe o produto   | Entrega confirmada                   | O sistema registra que o pedido foi recebido com sucesso.                                        |
 
 **Diagrama:**  
+
 ![diagrama_compra](https://github.com/user-attachments/assets/ee3af1f4-e22e-45df-bdbc-351978cc9f76)
 
 ---
@@ -105,6 +109,7 @@ Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para mel
 | Feedback do Cliente                  | Experiência do cliente    | Avaliação e melhorias contínuas             | O cliente avalia a experiência, e a loja mapeia pontos de melhoria para aperfeiçoar seus serviços.  |
 
 **Diagrama:**  
+
 ![diagrama_pos_venda](https://github.com/user-attachments/assets/02b148f6-6acc-48fd-ad5e-83cf217b3f53)
 
 ---
