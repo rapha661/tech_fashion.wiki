@@ -92,7 +92,7 @@ Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
 
 **Diagrama:**  
 
-![diagrama_compra](https://github.com/user-attachments/assets/ee3af1f4-e22e-45df-bdbc-351978cc9f76)
+![diagrama_entrega](https://github.com/user-attachments/assets/e6b3be7e-3a15-4a02-8689-4005fdaa9587)
 
 ---
 
