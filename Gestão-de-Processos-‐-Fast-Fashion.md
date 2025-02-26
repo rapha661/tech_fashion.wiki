@@ -1,9 +1,9 @@
 # Modelo de Negócio - E-commerce de Fast Fashion
 
-## 🔹 Introdução
+## Introdução
 Este projeto documenta os processos de negócio de um modelo de e-commerce de fast fashion baseado na Shein. A modelagem foi realizada para representar o fluxo de trabalho de cada processo essencial.
 
-## 🔹 Estrutura dos Processos
+## Estrutura dos Processos
 Os processos foram divididos em cinco categorias principais:
 
 1. **Cadastro e Login** – Garante que os usuários possam se registrar e acessar a plataforma.  
@@ -18,7 +18,7 @@ Cada um desses processos pode ser documentado em páginas individuais nesta Wiki
 
 ## Processos de Negócio
 
-### 🔹 Cadastro e Login
+### Cadastro e Login
 Este processo cobre o registro de novos usuários e o login no sistema.
 
 #### **Tabela de Detalhamento**
@@ -37,7 +37,7 @@ Este processo cobre o registro de novos usuários e o login no sistema.
 
 ---
 
-### 🔹 Aquisição e Gestão de Produtos
+### Aquisição e Gestão de Produtos
 Processo responsável pela seleção de fornecedores, compra de produtos e controle de qualidade.
 
 #### **Tabela de Detalhamento**
@@ -57,7 +57,7 @@ Processo responsável pela seleção de fornecedores, compra de produtos e contr
 
 ---
 
-### 🔹 Processo de Compra
+### Processo de Compra
 Fluxo que envolve a navegação no site, adição de produtos ao carrinho e checkout.
 
 #### **Tabela de Detalhamento**
@@ -76,7 +76,7 @@ Fluxo que envolve a navegação no site, adição de produtos ao carrinho e chec
 
 ---
 
-### 🔹 Logística e Entrega
+### Logística e Entrega
 Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
 
 #### **Tabela de Detalhamento**
@@ -96,7 +96,7 @@ Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
 
 ---
 
-### 🔹 Pós-Venda
+### Pós-Venda
 Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para melhoria contínua.
 
 #### **Tabela de Detalhamento**
