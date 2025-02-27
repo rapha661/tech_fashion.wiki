@@ -32,7 +32,7 @@ Este processo cobre o registro de novos usuários e o login no sistema.
 
 **Diagrama:** 
  
-![diagrama_cadastro_loginn](https://github.com/user-attachments/assets/94363e2d-f3de-47ba-8115-5b61bf42472e)
+![diagrama_cadastro_login_final](https://github.com/user-attachments/assets/4b86523a-2be0-460b-8e98-95aaff665a5a)
 
 ---
 
@@ -52,7 +52,7 @@ Processo responsável pela seleção de fornecedores, compra de produtos e contr
 
 **Diagrama:** 
 
-![diagrama_aquisicao_logisticaa](https://github.com/user-attachments/assets/31b01c86-69ef-44f7-a308-94cd10d15078)
+![diagrama_aquisicao_gestao_produtos](https://github.com/user-attachments/assets/b4c42d1a-5466-436c-8e4a-86b553489e98)
 
 ---
 
@@ -71,7 +71,7 @@ Fluxo que envolve a navegação no site, adição de produtos ao carrinho e chec
 
 **Diagrama:**  
 
-![diagrama_compra](https://github.com/user-attachments/assets/490b65ce-7a96-423c-afb3-9127b2992544)
+![diagrama_compra_final](https://github.com/user-attachments/assets/60c4735b-5b6c-4c80-b7ba-8f257a7c051a)
 
 ---
 
@@ -91,7 +91,7 @@ Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
 
 **Diagrama:**  
 
-![entrega_hori](https://github.com/user-attachments/assets/dee7b25e-5e66-4fef-9f9d-dffeb7d6fb48)
+![diagrama_logistica_entrega_final](https://github.com/user-attachments/assets/28f971de-3a5f-43b0-bb4a-c179f909eae3)
 
 ---
 
@@ -109,7 +109,7 @@ Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para mel
 
 **Diagrama:**  
 
-![poss](https://github.com/user-attachments/assets/57334b14-8ebf-4850-ac45-fccaa9168c01)
+![diagrama_pos_venda_final](https://github.com/user-attachments/assets/ced62f57-8501-41b7-b214-957542cbe1eb)
 
 ---
 
