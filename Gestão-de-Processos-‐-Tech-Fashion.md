@@ -109,7 +109,7 @@ Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para mel
 
 **Diagrama:**  
 
-![diagrama_pos](https://github.com/user-attachments/assets/93d5cf47-bf49-4499-a55c-c3a1993d9f6c)
+![poss](https://github.com/user-attachments/assets/57334b14-8ebf-4850-ac45-fccaa9168c01)
 
 ---
 
