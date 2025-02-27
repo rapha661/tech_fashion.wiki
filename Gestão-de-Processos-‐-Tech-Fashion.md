@@ -91,7 +91,7 @@ Trata do envio do pedido, rastreamento e confirmação da entrega ao cliente.
 
 **Diagrama:**  
 
-![diagrama_logistica_entrega](https://github.com/user-attachments/assets/4457a972-bc16-4d79-aaad-a0d08acfab25)
+![entrega_hori](https://github.com/user-attachments/assets/dee7b25e-5e66-4fef-9f9d-dffeb7d6fb48)
 
 ---
 
