@@ -110,7 +110,7 @@ Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para mel
 
 **Diagrama:**  
 
-![Uploading diagrama_pos_vendaa.png…]()
+![diagrama_pos_vendaa](https://github.com/user-attachments/assets/ce84604d-0e63-4ddc-9c19-34a01a8d83b5)
 
 ---
 
