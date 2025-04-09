@@ -115,3 +115,11 @@ Gerenciamento de trocas, reembolsos e análise do feedback dos clientes para mel
 
 ## Conclusão
 Com esses processos documentados, é possível ter uma visão clara do **fluxo de trabalho** do e-commerce de fast fashion, identificando cada etapa, seus responsáveis e os pontos críticos de decisão.
+
+---
+
+### **Requisições do Software - História do Usuário**
+
+[RequisitosTechFashion.pdf](https://github.com/user-attachments/files/19675485/RequisitosTechFashion.pdf)
+
+
