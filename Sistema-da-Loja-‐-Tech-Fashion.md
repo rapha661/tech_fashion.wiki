@@ -88,3 +88,12 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 
 ### Administração
 - Como administrador, quero cadastrar e gerenciar os produtos e fornecedores disponíveis.  
+
+## 8. Protótipos de Telas
+
+Para acessar o protótipo interativo, clique no link abaixo:
+
+🔗 [Visualizar no Figma usuário](https://www.figma.com/proto/leGP22M8E90Or5NsPmodTO/Projeto-Engenharia-Software?node-id=7-2&p=f&t=bZDzdZfeBNgl1cPR-0&scaling=contain&content-scaling=fixed&page-id=0%3A1)
+
+🔗 [Visualizar no Figma administrador](https://www.figma.com/proto/leGP22M8E90Or5NsPmodTO/Projeto-Engenharia-Software?node-id=139-342&p=f&t=bZDzdZfeBNgl1cPR-0&scaling=min-zoom&content-scaling=fixed&page-id=133%3A688&starting-point-node-id=139%3A342)
+
