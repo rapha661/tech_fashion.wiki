@@ -1,0 +1,90 @@
+# Projeto - Sistema de Loja (E-commerce de Fast Fashion)
+
+## 1. Modelo de Processo de Software
+
+**Modelo Escolhido:** Modelo Incremental
+
+**Justificativa:**  
+O sistema da loja envolve múltiplos módulos integrados, como cadastro/login, compras, logística, pós-venda e gestão de fornecedores. O modelo incremental permite o desenvolvimento por etapas, começando pelas funcionalidades essenciais e evoluindo gradualmente. Cada incremento pode ser testado e validado com stakeholders, o que reduz riscos e facilita ajustes. A especificação dos requisitos funcionais será feita por meio da técnica de Histórias de Usuário, o que facilita a priorização, clareza e comunicação com os envolvidos.
+
+---
+
+## 2. Stakeholders e Impacto no Sistema
+
+| Stakeholder             | Impacto no Sistema                                                      |
+|-------------------------|-------------------------------------------------------------------------|
+| Cliente                 | Realiza cadastro, compras, rastreio e solicita trocas/reembolsos.       |
+| Fornecedor (Dropshipping) | Recebe pedidos e envia diretamente ao cliente.                        |
+| Administrador do Sistema | Controla usuários, produtos, fornecedores e oferece suporte.          |
+
+---
+
+## 3. Técnica de Coleta de Requisitos
+
+**Técnica Escolhida:** Histórias de Usuário
+
+**Justificativa:**  
+Facilidade e agilidade em levantar os requisitos para ambas as partes.
+
+---
+
+## 4. Requisitos Funcionais
+
+1. Cadastro e login de clientes com validação.  
+2. Visualização e busca de produtos no catálogo.  
+3. Adição de produtos ao carrinho e finalização de compras.  
+4. Escolha de forma de pagamento.  
+5. Receber atualizações de envio do fornecedor.  
+6. Rastrear pedido em tempo real.  
+7. Solicitação de troca ou devolução.  
+8. Aprovação/recusa de trocas e reembolsos pela administração.  
+9. Gerenciamento de produtos e fornecedores pela administração.  
+10. Notificação de falhas na entrega.  
+
+---
+
+## 5. Requisitos Não Funcionais
+
+| Categoria         | Requisito                                                                 |
+|-------------------|---------------------------------------------------------------------------|
+| Performance       | Resposta em até 2 segundos para consultas comuns.                         |
+| Segurança         | Senhas com hash seguro; comunicação com HTTPS.                           |
+| Disponibilidade   | Sistema disponível 99% do tempo.                                          |
+| Usabilidade       | Interface responsiva, intuitiva (máximo 6 cliques, sem instrução prévia) e compatível com dispositivos móveis. |
+| Interoperabilidade| Integração com API de pagamento e sistema de logística.                   |
+| Operacionais      | Sistema hospedado em nuvem, acessado via navegador.                      |
+
+---
+
+## 6. Regras de Negócio
+
+1. A loja não possui estoque próprio; os pedidos são enviados por fornecedores.  
+2. Cancelamento só é permitido antes do envio pelo fornecedor.  
+3. Produto indisponível resulta em reembolso automático.  
+4. Prazo de entrega é informado conforme fornecedor.  
+5. Troca ou devolução pode ser solicitada em até 7 dias úteis.  
+6. A loja intermedia comunicação entre cliente e fornecedor.  
+
+---
+
+## 7. Requisitos em Forma de Histórias de Usuário
+
+### Cadastro/Login
+- Como cliente, quero me cadastrar no sistema para poder realizar compras.  
+- Como cliente, quero recuperar minha senha caso eu a esqueça.  
+
+### Compras
+- Como cliente, quero visualizar produtos para decidir o que comprar.  
+- Como cliente, quero adicionar produtos ao carrinho para organizá-los antes da compra.  
+- Como cliente, quero escolher a forma de pagamento mais conveniente no checkout.  
+
+### Pós-venda
+- Como cliente, quero solicitar a troca de um produto defeituoso de forma prática.  
+- Como loja, quero avaliar pedidos de troca para decidir se aprovo ou não.  
+
+### Logística
+- Como cliente, quero acompanhar o status da entrega do meu pedido.  
+- Como loja, quero registrar o envio do pedido para manter o cliente informado.  
+
+### Administração
+- Como administrador, quero cadastrar e gerenciar os produtos e fornecedores disponíveis.  
