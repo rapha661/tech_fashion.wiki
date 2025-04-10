@@ -39,7 +39,6 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 7. Solicitação de troca ou devolução.  
 8. Aprovação/recusa de trocas e reembolsos pela administração.  
 9. Gerenciamento de produtos e fornecedores pela administração.  
-10. Notificação de falhas na entrega.  
 
 ---
 
@@ -50,7 +49,7 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 | Performance       | Resposta em até 2 segundos para consultas comuns.                         |
 | Segurança         | Senhas com hash seguro; comunicação com HTTPS.                           |
 | Disponibilidade   | Sistema disponível 99% do tempo.                                          |
-| Usabilidade       | Interface responsiva, intuitiva (máximo 6 cliques, sem instrução prévia) e compatível com dispositivos móveis. |
+| Usabilidade       | Interface mobile, simples e intuitiva para a melhor experiência do cliente |
 | Interoperabilidade| Integração com API de pagamento e sistema de logística.                   |
 | Operacionais      | Sistema hospedado em nuvem, acessado via navegador.                      |
 
@@ -60,7 +59,7 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 
 1. A loja não possui estoque próprio; os pedidos são enviados por fornecedores.  
 2. Cancelamento só é permitido antes do envio pelo fornecedor.  
-3. Produto indisponível resulta em reembolso automático.  
+3. Produto indisponível resulta em cancelamento automático do pedido e reembolso automático.  
 4. Prazo de entrega é informado conforme fornecedor.  
 5. Troca ou devolução pode ser solicitada em até 7 dias úteis.  
 6. A loja intermedia comunicação entre cliente e fornecedor.  
@@ -80,14 +79,14 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 
 ### Pós-venda
 - Como cliente, quero solicitar a troca de um produto defeituoso de forma prática.  
-- Como loja, quero avaliar pedidos de troca para decidir se aprovo ou não.  
-
-### Logística
+- Como cliente, quero avaliar qual foi a qualidade do processo da minha compra e do meu produto.
+- Como loja, quero avaliar pedidos de troca para decidir se aprovo ou não. 
 - Como cliente, quero acompanhar o status da entrega do meu pedido.  
-- Como loja, quero registrar o envio do pedido para manter o cliente informado.  
 
 ### Administração
-- Como administrador, quero cadastrar e gerenciar os produtos e fornecedores disponíveis.  
+- Como administrador, quero cadastrar e gerenciar os produtos e fornecedores disponíveis. 
+- Como administrador, quero acompanhar todos os fornecedores presentes na loja.
+- Como administrador, quero acompanhar todos os pedidos e seu andamento. 
 
 ## 8. Protótipos de Telas
 
