@@ -1,4 +1,4 @@
-# Projeto - Sistema de Loja (E-commerce de Fast Fashion)
+# Requisito de software e protótipo ‐ Tech Fashion
 
 ## 1. Modelo de Processo de Software
 
