@@ -30,15 +30,15 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 
 ## 4. Requisitos Funcionais
 
-1. Cadastro e login de clientes com validação.  
-2. Visualização e busca de produtos no catálogo.  
-3. Adição de produtos ao carrinho e finalização de compras.  
-4. Escolha de forma de pagamento.  
-5. Receber atualizações de envio do fornecedor.  
-6. Rastrear pedido em tempo real.  
-7. Solicitação de troca ou devolução.  
-8. Aprovação/recusa de trocas e reembolsos pela administração.  
-9. Gerenciamento de produtos e fornecedores pela administração.  
+RF01. Cadastro e login de clientes com validação.  
+RF02. Visualização e busca de produtos no catálogo.  
+RF03. Adição de produtos ao carrinho e finalização de compras.  
+RF04. Escolha de forma de pagamento.  
+RF05. Receber atualizações de envio do fornecedor.  
+RF06. Rastrear pedido em tempo real.  
+RF07. Solicitação de troca ou devolução.  
+RF08. Aprovação/recusa de trocas e reembolsos pela administração.  
+RF09. Gerenciamento de produtos e fornecedores pela administração.  
 
 ---
 
@@ -57,12 +57,12 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 
 ## 6. Regras de Negócio
 
-1. A loja não possui estoque próprio; os pedidos são enviados por fornecedores.  
-2. Cancelamento só é permitido antes do envio pelo fornecedor.  
-3. Produto indisponível resulta em cancelamento automático do pedido e reembolso automático.  
-4. Prazo de entrega é informado conforme fornecedor.  
-5. Troca ou devolução pode ser solicitada em até 7 dias úteis.  
-6. A loja intermedia comunicação entre cliente e fornecedor.  
+RN01. A loja não possui estoque próprio; os pedidos são enviados por fornecedores.  
+RN02. Cancelamento só é permitido antes do envio pelo fornecedor.  
+RN03. Produto indisponível resulta em cancelamento automático do pedido e reembolso automático.  
+RN04. Prazo de entrega é informado conforme fornecedor.  
+RN05. Troca ou devolução pode ser solicitada em até 7 dias úteis.  
+RN06. A loja intermedia comunicação entre cliente e fornecedor.  
 
 ---
 
