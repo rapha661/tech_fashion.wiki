@@ -30,7 +30,7 @@ Facilidade e agilidade em levantar os requisitos para ambas as partes.
 
 ## 4. Requisitos Funcionais
 
-RF01. Cadastro e login de clientes com validação.  
+RF01. Cadastro e login de clientes e fornecedores com validação.  
 RF02. Visualização e busca de produtos no catálogo.  
 RF03. Adição de produtos ao carrinho e finalização de compras.  
 RF04. Escolha de forma de pagamento.  
