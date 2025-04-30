@@ -38,7 +38,8 @@ RF05. Receber atualizações de envio do fornecedor.
 RF06. Rastrear pedido em tempo real.  
 RF07. Solicitação de troca ou devolução.  
 RF08. Aprovação/recusa de trocas e reembolsos pela administração.  
-RF09. Gerenciamento de produtos e fornecedores pela administração.  
+RF09. Gerenciamento de produtos e fornecedores pela administração.
+RF10. Avaliação de produtos.  
 
 ---
 
