@@ -4,7 +4,7 @@
 
 O diagrama abaixo apresenta os atores externos que interagem com o sistema TechFashion e os fluxos principais de comunicação entre eles.
 
-![diagrama_contexto_externo](https://github.com/user-attachments/assets/077a594c-f110-4c82-976b-9e26b27983f7)
+![diagrama_caso_uso](https://github.com/user-attachments/assets/f42a2e23-73e3-42dc-9985-02a0514c9697)
 
 ---
 
@@ -12,7 +12,7 @@ O diagrama abaixo apresenta os atores externos que interagem com o sistema TechF
 
 O diagrama de casos de uso mostra como os atores interagem com o aplicativo mobile TechFashion em suas principais funcionalidades.
 
-![diagrama_caso_uso](https://github.com/user-attachments/assets/f42a2e23-73e3-42dc-9985-02a0514c9697)
+![diagrama_contexto_externo](https://github.com/user-attachments/assets/077a594c-f110-4c82-976b-9e26b27983f7)
 
 
 ---
