@@ -95,7 +95,7 @@ Os casos de uso foram descritos conforme o modelo definido pelo professor, com b
 |--------------------|--------------------------------------------------------------------------------------------------------------------------------------|
 | **Identificação**  | UC06 - Realizar Pagamento                                                                                                            |
 | **Função**         | Permite que o cliente efetue o pagamento dos produtos selecionados.                                                                 |
-| **Atores**         | Cliente                                                                                                                              |
+| **Atores**         | Cliente, Sistema de Pagamento                                                                                                                            |
 | **Pré-condição**   | Cliente logado e com itens no carrinho.                                                                                              |
 | **Pós-condição**   | O sistema registra o pagamento e gera um pedido com status “aguardando envio”.                                                      |
 | **Fluxo principal**| 1. Cliente acessa o carrinho.<br>2. Toca em “Finalizar pedido”.<br>3. Escolhe forma de pagamento.<br>4. Preenche dados.<br>5. Confirma e recebe confirmação. |
@@ -121,7 +121,7 @@ Os casos de uso foram descritos conforme o modelo definido pelo professor, com b
 |--------------------|------------------------------------------------------------------------------------------------------------|
 | **Identificação**  | UC08 - Receber Atualizações de Envio                                                                       |
 | **Função**         | Notifica o cliente sobre atualizações de envio do pedido.                                                 |
-| **Atores**         | Cliente                                                                                                     |
+| **Atores**         | Cliente, Fornecedor                                                                                       |
 | **Pré-condição**   | Pedido enviado com status atualizado pelo fornecedor.                                                     |
 | **Pós-condição**   | O cliente é notificado com a atualização do envio.                                                        |
 | **Fluxo principal**| 1. Fornecedor atualiza status.<br>2. Sistema envia notificação push.<br>3. Cliente visualiza a notificação. |
@@ -186,7 +186,7 @@ Os casos de uso foram descritos conforme o modelo definido pelo professor, com b
 |--------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **Identificação**  | UC13 - Gerenciamento de Produtos e Fornecedores                                                                                   |
 | **Função**         | Permite que o administrador adicione, edite ou remova produtos e fornecedores via aplicativo administrativo.                      |
-| **Atores**         | Administrador                                                                                                                      |
+| **Atores**         | Administrador, Fornecedor                                                                                                                     |
 | **Pré-condição**   | O administrador deve estar autenticado no sistema.                                                                                 |
 | **Pós-condição**   | O sistema reflete as alterações realizadas na base de produtos e fornecedores.                                                    |
 | **Fluxo principal**| 1. Administrador acessa a seção de gerenciamento.<br>2. Escolhe “Produtos” ou “Fornecedores”.<br>3. Adiciona/edita/exclui registros.<br>4. Salva alterações. |
